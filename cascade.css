@@ -1,0 +1,1227 @@
+*
+
+
+
+
+
+/* index.html's Main Background */
+/* map.html's Main Background */
+/* oldmain.html Main Background */
+/* industrialartsbuilding.html Main Background */
+/* matthewshall.html Main Background */
+/* steeple.html Main Background */
+/* universitygatewaybuilding.html Main Background */
+/* memorialunion.html Main Background */
+/* palmwalk.html Main Background */
+/* healthservice.html Main Background */
+/* sundevilsstadium.html Main Background */ 
+/* bridge.html Main Background */
+/* citations.html Main Background */
+body {
+   background-color: #800800;
+}
+
+
+
+
+
+/* index.html - cascade Section */
+ 
+
+
+/* index.html's header's Title */
+h1 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-weight: bolder;
+   color: #ffd700;
+   text-align: center;
+}
+
+/* index.html's heroimg's Hero Image */
+#heroimg {
+   width: 950px;
+   height: 450px;
+   position: absolute;
+   margin-left: 225px;
+   margin-top: 17px;
+}
+
+/* index.html's nav's Section (Shape) */
+nav {
+   background-color: #ffd700;
+   width: 450px;
+   height: 128px;
+   position: absolute;
+   margin-left: 485px;
+   margin-top: 525px;
+}
+
+/* index.html's nav's Main Links */
+ul > li {
+   list-style-type: none;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+}
+ul > li > a {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   position: relative;
+   margin-left: -15px;
+   margin-right: 20px;
+   padding: 10px;
+   display: grid;
+    
+}
+ul > li > a:link {
+   text-decoration: none;
+   color: #800800;
+}
+ul > li > a:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+ul > li > a:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+/* index.html's Red Bullet Content */
+.indexh2_1 {
+   position: relative;
+   margin-top: 775px;
+}
+
+/* index.html's Red Bullet Lists */
+.indexul1 {
+   background-color: #ffffff;
+   width: 950px;
+   list-style-type: none;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: relative;
+   margin-left: 215px;
+   padding: 10px;
+   display: grid;
+}
+
+
+/* map.html - cascade Section */
+
+
+
+/* map.html's ASU Safari Mastery Map (Image) */ 
+#ASUSafariMasteryMap {
+   width: 2880px;
+   height: 1545px;
+}
+
+/* Red Bullets */
+/* map.html's Go to Old Main Page (Red Bullet) */
+#GotoOldMainPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1408px;
+   margin-top: -703px;
+}
+/* map.html's Go to Matthews Hall Page (Red Bullet) */
+#GotoMatthewsHallPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1233px;
+   margin-top: -665px;
+}
+/* map.html's Go to Hayden Liberty Page (Red Bullet) */
+#GotoHaydenLibertyPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1338px;
+   margin-top: -546px;
+}
+/* map.html's Go to University Gateway Building Page (Red Bullet) */
+#GotoUniversityGatewayBuildingPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 912px;
+   margin-top: -622px;
+}
+/* map.html's Go to Memorial Union Page (Red Bullet) */
+#GotoMemorialUnionPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1370px;
+   margin-top: -382px;
+}
+/* map.html's Go to ASU Palm Walk Page (Red Bullet) */
+#GotoASUPalmWalkPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1525px;
+   margin-top: -675px;
+}
+/* map.html's Go to Mountain America Stadium Page (Red Bullet) */
+#GotoMountainAmericaStadiumPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1537px;
+   margin-top: -1355px;
+}
+/* map.html's Go to "A" Mountain Page (Red Bullet) */
+#GotoAMountainPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1180px;
+   margin-top: -1325px;
+}
+/* map.html's Go to Atmosphere Building Page (Red Bullet) */
+#GotoAtmosphereBuildingPage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1163px;
+   margin-top: -990px;
+}
+/* map.html's Go to ASU Bridge Page (Red Bullet) */
+#GotoASUBridgePage {
+   border-radius: 50%;
+   background-color: #ff0000;
+   border: 5px solid #ffffff;
+   width: 25px;
+   height: 25px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+   position: absolute;
+   margin-left: 1525px;
+   margin-top: -861px;
+}
+
+/* map.html's Go Back to Main Page */
+#GoBacktoMainPagefrommap {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -1503px;
+}
+#GoBacktoMainPagefrommap:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMainPagefrommap:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMainPagefrommap:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* oldmain.html - cascade Section */
+
+
+
+/* oldmain.html's main's Old Main Then (Image) */
+#OldMainThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* oldmain.html's main's Old Main Now (Image) */
+#OldMainNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* oldmain.html's Go Back to Map Page */
+#GoBacktoMapPagefromoldmain {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefromoldmain:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefromoldmain:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefromoldmain:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* matthewshall.html - cascade Section */
+
+
+
+/* matthewshall.html's main's Matthews Hall Then (Image) */
+#MattewsHallThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* matthewshall.html's main's Matthews Hall Now (Image) */
+#MatthewsHallNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* matthewshall.html's Go Back to Map Page */
+#GoBacktoMapPagefrommatthewshall {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefrommatthewshall:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefrommatthewshall:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefrommatthewshall:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* haydenliberty.html - cascade Section */
+
+
+
+/* haydenliberty.html's main's Hayden Liberty Then (Image) */
+#HaydenLibertyThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* haydenliberty.html's main's Hayden Liberty Now (Image) */
+#HaydenLibertyNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* haydenliberty.html's Go Back to Map Page */
+#GoBacktoMapPagefromhaydenliberty {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefromhaydenliberty:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefromhaydenliberty:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefromhaydenliberty:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* universitygatewaybuilding.html - cascade Section */
+
+
+
+/* universitygatewaybuilding.html's main's University Gateway Building Then (Image) */
+#UniversityGatewayBuildingThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* universitygatewaybuilding.html's main's University Gateway Building Now (Image) */
+#UniversityGatewayBuildingNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* universitygatewaybuilding.html's Go Back to Map Page */
+#GoBacktoMapPagefromuniversitygatewaybuilding {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefromuniversitygatewaybuilding:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefromuniversitygatewaybuilding:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefromuniversitygatewaybuilding:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* memorialunion.html - cascade Section */
+
+
+
+/* memorialunion.html's main's Memorial Union Then (Image) */
+#MemorialUnionThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* memorialunion.html's main's Memorial Union Now (Image) */
+#MemorialUnionNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* memorialunion.html's Go Back to Map Page */
+#GoBacktoMapPagefrommemorialunion {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefrommemorialunion:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefrommemorialunion:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefrommemorialunion:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+/* memorialunion.html's main's Memeorial Union Kahoot Question QR Code (Image) */
+#MemorialUnionKahootQuestionsQRCodeimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 100px;
+}
+
+
+
+/* mainsidewalk.html - cascade Section */
+
+
+
+/* mainsidewalk.html's main's ASU Plam Walk Then (Image) */
+#ASUPalmWalkThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* mainsidewalk.html's main's ASU Palm Walk Now (Image) */
+#ASUPalmWalkNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* palmwalk.html's Go Back to Map Page */
+#GoBacktoMapPagefrompalmwalk {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefrompalmwalk:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefrompalmwalk:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefrompalmwalk:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* mountainamericastadium.html - cascade Section */
+
+
+
+/* mountainamericastadium.html's main's Mountain America Stadium Then (Image) */
+#MountainAmericaStadiumThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* mountainamericastadium.html's main's Mountain America Stadium Now (Image) */
+#MountainAmericaStadiumNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* mountainamericastadium.html's Go Back to Map Page */
+#GoBacktoMapPagefrommountainamericastadium {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefrommountainamericastadium:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefrommountainamericastadium:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefrommountainamericastadium:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* amountain.html - cascade Section */
+
+
+
+/* amountain.html's main's A Mountain Then (Image) */
+#AMountainThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* amountain.html's main's A Mountain Now (Image) */
+#AMountainNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* amountain.html's Go Back to Map Page */
+#GoBacktoMapPagefromamountain {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefromamountain:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefromamountain:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefromamountain:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* atmospherebuilding.html - cascade Section */
+
+
+
+/* atmospherebuilding.html's main's Atmosphere Building Then (Image) */
+#AtmosphereBuildingThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* atmospherebuilding.html's main's Atmosphere Building Now (Image) */
+#AtmosphereBuildingNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* atmospherebuilding.html's Go Back to Map Page */
+#GoBacktoMapPagefromatmospherebuilding {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefromatmospherebuilding:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefromatmospherebuilding:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefromatmospherebuilding:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+/* bridge.html - cascade Section */
+
+
+
+/* bridge.html's main's ASU Bridge Then (Image) */
+#ASUBridgeThenimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 200px;
+   margin-top: 200px;
+}
+
+/* bridge.html's main's ASU Bridge Now (Image) */
+#ASUBridgeNowimg {
+   width: 350px;
+   height: 350px;
+   margin-left: 315px;
+   margin-top: 200px;
+}
+
+/* bridge.html's Go Back to Map Page */
+#GoBacktoMapPagefrombridge {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -13px;
+}
+#GoBacktoMapPagefrombridge:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMapPagefrombridge:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMapPagefrombridge:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+/* bridge.html's main's ASU Bridge Kahoot Question QR Code (Image) */
+#ASUBridgeKahootQuestionsQRCodeimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 100px;
+}
+
+
+
+/* citations.html (+ (cascadeWords)) - cascade Section */
+
+
+
+/* oldmain.html's header's Context */
+/* matthewshall.html's header's Context */
+/* haydenliberty.html's header's Context */
+/* universitygatewaybuilding.html's header's Context */
+/* memorialunion.html's header's Context */
+/* palmwalk.html's header's Context */
+/* mountainamericastadium.html's header's Context */
+/* amountain.html's header's Context */
+/* atmospherebuilding.html's header's Context */
+/* bridge.html's header's Context */
+/* citations.html's header's Context */
+h2 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: center;
+}
+
+/* citations.html's main's Description (+ Others) Content */
+h4 {
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: left;
+   margin-top: 200px;
+}
+
+/* citations.html's main's White Links with Underlines (+ Others) */
+a {
+   color: #ffffff;
+}
+
+/* citations.html's main's Explanation's Description */
+.CitationsDescription1 {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citations.html's main's ASU Campus with Citation (Image) */
+#ASUCampuswithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's Historic ASU Safari Mastery Map with Citation (Image) */
+#ASUSafariMasteryMapwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's Old Main Then (Image) */
+#OldMainThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's Matthews Hall Then (Image) */
+#MatthewsHallThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 200px;
+}
+
+/* citations.html's main's Hayden Liberty Then (Image) */
+#HaydenLibertyThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 200px;
+}
+
+/* citations.html's main's Unversity Gateway Building Then (Image) */
+#UniversityGatewayBuildingThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 200px;
+}
+
+/* citations.html's main's Memorial Union Then (Image) */
+#MemorialUnionThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's ASU Palm Walk Then (Image) */
+#ASUPalmWalkThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's Mountain America Stadium Then (Image) */
+#MountainAmericaStadiumThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's A Mountian Then (Image) */
+#AMountainThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's Atmosphere Building Then (Image) */
+#AtmosphereBuildingThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citations.html's main's Atmosphere Building Then (Image) */
+#ASUBridgeThenwithCitationimg {
+   width: 500px;
+   height: 450px;
+   margin-left: 450px;
+   margin-top: 450px;
+}
+
+/* citation.html's Go Back to Main Page */
+#GoBacktoMainPagefromcitation {
+   background-color: #ffffff;
+   border: 5px solid #000000;
+   width: 100px;
+   height: 20px;
+   font-family: 'Times New Roman', Times, serif;
+   text-decoration: none;
+   font-weight: bold;
+   text-align: center;
+   position: absolute;
+   margin-left: 75px;
+   margin-top: -193px;
+}
+#GoBacktoMainPagefromcitation:link {
+   text-decoration: none;
+   color: #800800;
+}
+#GoBacktoMainPagefromcitation:active {
+   text-decoration: none;
+   color: #0000ff;
+}
+#GoBacktoMainPagefromcitation:visited {
+   text-decoration: none;
+   color: #800080;
+}
+
+
+
+
+
+/* (cascadeWords) - cascade Section */
+
+
+
+
+
+/* oldmain.html's header's History Content */
+/* oldunion.html's main's History Content */
+/* haydenliberty.html's main's History Content */
+/* universitygatewaybuilding.html's main's History Content */
+/* memorialunion.html's main's History Content */
+/* palmwalk.html's main's History Content */
+/* mountainamericastadium.html's main's History Content */
+/* amountain.html's main's History Content */
+/* atmospherebuilding.html's main's History Content */
+/* bridge.html's main's History Content */
+h3 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #ffd700;
+   text-align: left;
+}
+
+/* oldmain.html's main's History Description */
+.OldMainDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* matthewshall.html's main's History Description */
+.MatthewsHallDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* haydenliberty.html's main's History Description */
+.HaydenLibertyDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* universitygatewaybuilding.html's main's History Description */
+.UnversityGatewayBuildingDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* memorialunion.html's main's History Description */
+.MemorialUnionDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* palmwalk.html's main's History Description */
+.ASUPalmWalkDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* mountainamerica.html's main's History Description */
+.MountainAmericaStadiumDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* amountain.html's main's History Description */
+.AMountainDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* atmospherebuilding.html's main's History Description */
+.AtmosphereBuildingDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* bridge.html's main's History Description */
+.ASUBridgeDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+
+/* citation.html's main's ASU Campus's Citation Description */
+.ASUCampuswithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's ASU Safari Mastery Map's Citation Description */
+.ASUSafariMasteryMapwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's Old Main's Citation Description */
+.OldMainThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's Matthews Hall's Citation Description */
+.MatthewsHallThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's Hayden Liberty's Citation Description */
+.HaydenLibertyThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's University Gateway Building's Citation Description */
+.UniversityGatewayBuildingThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's Memorial Union's Citation Description */
+.MemorialUnionThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's ASU Palm Walk's Citation Description */
+.ASUPalmWalkThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's Mountain American Stadium's Citation Description */
+.MountainAmericaStadiumThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's A Mountain's Citation Description */
+.AMountainThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation.html's main's Atmosphere Building's Citation Description */
+.AtmosphereBuildingThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+/* citation's main's ASU Bridge's Citation Description */
+.ASUBridgeThenwithCitationDescription {
+   font-family: Arial, Helvetica, sans-serif;
+   color: #ffd700;
+   text-align: left;
+   margin-left: 25px;
+}
+
+
+
+
+
+/* (Tables) - cascade Section */
+
+
+
+
+
+#FactTables {
+   width: 100px;
+}
+#FactTables, th, td {
+   border: 5px solid #ffd500;
+   background-color: #ffffff;
+   padding: 10px;
+   margin-left: 600px;
+   margin-top: 35px;  
+}
+table {
+   border-collapse: collapse;
+   height: 100%;
+   width: 100%;
+   font-family: Arial, Helvetica, sans-serif;
+}
+th, td {
+   border: 5px solid #ffd500;
+   background-color: #ffffff;
+   padding: 10px;
+   position: relative;
+   margin-left: 358px;
+   margin-top: 125px;
+    
+}
+th, td {
+   text-align: center;
+}
